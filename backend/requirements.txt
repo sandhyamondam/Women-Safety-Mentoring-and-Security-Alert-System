@@ -1,0 +1,10 @@
+flask
+flask-cors
+scikit-learn
+pandas
+joblib
+apscheduler
+firebase-admin
+requests
+twilio
+python-dotenv

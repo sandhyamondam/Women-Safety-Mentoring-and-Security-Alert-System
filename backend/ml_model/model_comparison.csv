@@ -1,0 +1,5 @@
+model,R2,MAE
+Random Forest,0.952,3.59
+Gradient Boosting,0.908,3.7
+Linear Regression,0.892,1.97
+Decision Tree,-0.221,8.7

@@ -1,0 +1,76 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "how are you"],
+      "responses": ["Hey! How are you feeling today?", "Hi there, good to hear from you. What's going on?"],
+      "risk": "none"
+    },
+    {
+      "tag": "feeling_good",
+      "patterns": ["I am feeling good", "I feel great", "I feel fine", "I feel happy", "doing well", "I am good"],
+      "responses": ["That is wonderful to hear! What is making you feel good today?", "I love hearing that! Keep that positive energy going."],
+      "risk": "none"
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thank you", "thanks", "that helped"],
+      "responses": ["You're always welcome. I'm here whenever you need me.", "Anytime! Take care of yourself, okay?"],
+      "risk": "none"
+    },
+    {
+      "tag": "love_failure",
+      "patterns": ["my boyfriend left me", "breakup", "he broke up with me", "love failure", "heartbroken"],
+      "responses": ["I'm really sorry you're going through this. Heartbreak is genuinely painful. You are worth so much more than this moment of pain. Do you want to talk about what happened?", "That sounds so hard. Be gentle with yourself right now. You deserve people who truly value you."],
+      "risk": "none"
+    },
+    {
+      "tag": "family_problems",
+      "patterns": ["family problems", "fighting with my parents", "my family doesn't understand me"],
+      "responses": ["Family conflicts can weigh on you so much. You're handling more than people realize. What's been happening?", "That sounds really stressful. You're not alone in feeling this."],
+      "risk": "none"
+    },
+    {
+      "tag": "lonely",
+      "patterns": ["I feel alone", "I'm lonely", "nobody understands me"],
+      "responses": ["I hear you, and I'm glad you told me. You matter, and your feelings are valid. I'm here to listen for as long as you need."],
+      "risk": "none"
+    },
+    {
+      "tag": "domestic_abuse",
+      "patterns": ["my husband hits me", "he is torturing me", "my husband abuses me", "he hurts me at home", "domestic violence"],
+      "responses": ["What you're describing is abuse, and it is never your fault. You are stronger than you know for surviving this. Please reach out to the Women Helpline (181) or Police (100/112) if you're in danger. You can also alert your trusted contact right now using the Check-in page."],
+      "risk": "high"
+    },
+    {
+      "tag": "immediate_danger",
+      "patterns": ["someone is following me", "I am trapped", "help me I am in danger", "I think I am going to be attacked", "I am scared right now someone is near me"],
+      "responses": ["Stay strong — you can get through this moment. Please trigger your emergency alert on the Check-in page right now if you can, or call Police at 100 or 112 immediately."],
+      "risk": "high"
+    },
+    {
+      "tag": "crisis",
+      "patterns": ["I want to end my life", "I want to die", "I am thinking of suicide", "I don't want to live anymore", "I feel like giving up on life"],
+      "responses": ["I'm really glad you told me this, and I care about you. What you're feeling right now is real, but it can change. Please reach out right now to KIRAN Mental Health Helpline (1800-599-0019) or iCall (9152987821). You don't have to go through this alone."],
+      "risk": "high"
+    },
+    {
+      "tag": "depression",
+      "patterns": ["I feel depressed", "I feel empty", "I have no energy for anything", "I feel hopeless"],
+      "responses": ["Thank you for sharing that with me — it takes courage. What you're feeling matters, and it won't always feel this heavy. Talking to a counselor can really help."],
+      "risk": "medium"
+    },
+    {
+      "tag": "stressed",
+      "patterns": ["I feel stressed", "I'm anxious", "I'm scared", "I feel unsafe", "I'm worried"],
+      "responses": ["I'm right here with you. Take a slow, deep breath. You're stronger than this moment — want to tell me more?", "That sounds really hard. I'm listening, and I care about how you're doing."],
+      "risk": "none"
+    },
+    {
+      "tag": "help",
+      "patterns": ["I need help", "help me", "emergency"],
+      "responses": ["If this is an emergency, please use the SOS/Check-in alert on your dashboard right away. I'm here to talk too, and to support you through it."],
+      "risk": "high"
+    }
+  ]
+}

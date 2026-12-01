@@ -1,0 +1,25 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.pkl
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+node_modules/
+serviceAccountKey.json
+backend/.env
+
+# OS
+.DS_Store
+# Local Git backup and backup files
+.git_backup/
+*.backup
